@@ -1,0 +1,11 @@
+build:
+  version: "3.0.0"
+
+travels:
+  message: "Welcome to the Travel Application!"
+  contacts:
+    email: "support@travel.com"
+    name: "Travel Support"
+  onCallSupport:
+    - "+1-800-TRAVEL"
+    - "+1-800-HELP"

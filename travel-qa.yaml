@@ -1,0 +1,11 @@
+build:
+  version: "2.0.0"
+
+travels:
+  message: "Welcome to the Travel Application! - QA Environment"
+  contacts:
+    email: "support-qa@travel.com"
+    name: "Travel Support - QA"
+  onCallSupport:
+    - "+1-800-TRAVEL-QA"
+    - "+1-800-HELP-QA"

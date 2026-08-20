@@ -1,0 +1,11 @@
+build:
+  version: "1.0.0"
+
+travels:
+  message: "Welcome to the Travel Application! - Production Environment"
+  contacts:
+    email: "support-prod@travel.com"
+    name: "Travel Support - Production"
+  onCallSupport:
+    - "+1-800-TRAVEL-PROD"
+    - "+1-800-HELP-PROD"
