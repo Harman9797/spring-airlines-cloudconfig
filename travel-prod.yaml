@@ -2,7 +2,7 @@ build:
   version: "1.0.0"
 
 travels:
-  message: "Welcome to the Travel Application! - Production Environment"
+  message: "Welcome to the Travel Application! - Prod Environment"
   contacts:
     email: "support-prod@travel.com"
     name: "Travel Support - Production"
